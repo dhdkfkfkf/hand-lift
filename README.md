@@ -6,6 +6,9 @@
 
 不改动任何卡牌设计，保留原版扇形布局、悬停放大、出牌与选牌操作；只依赖 BaseMod，支持所有角色与模组卡牌，不绑定任何角色 Mod。
 
+- GitHub：https://github.com/dhdkfkfkf/hand-lift
+- 创意工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3862151846
+
 ## 效果
 
 - 原版手牌位置偏低，卡牌底部、类型标牌或说明文字容易落到屏幕外。
