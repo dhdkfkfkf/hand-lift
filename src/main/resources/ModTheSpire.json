@@ -1,0 +1,14 @@
+{
+  "modid": "handlift",
+  "name": "手牌上移",
+  "author_list": [
+    "dhdkfkfkf"
+  ],
+  "description": "战斗内将全部手牌整体抬高，使每张牌的底部、说明文字与卡面边缘完整露出；保留原版横向扇形、角度、悬停放大与出牌逻辑。只依赖 BaseMod，支持所有角色与模组卡牌。",
+  "version": "1.0.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.30.0",
+  "dependencies": [
+    "basemod"
+  ]
+}
